@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dereon Crawford | Portfolio</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#0d0d0d;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:black;
+}
+
+header h1{
+margin:0;
+font-size:22px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:16px;
+}
+
+.hero{
+height:85vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h2{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+opacity:.8;
+}
+
+button{
+padding:12px 25px;
+border:none;
+background:white;
+font-size:16px;
+cursor:pointer;
+margin-top:20px;
+}
+
+section{
+padding:60px 40px;
+max-width:900px;
+margin:auto;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:#181818;
+padding:20px;
+border-radius:10px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:black;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Dereon Crawford</h1>
+<nav>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#goals">Goals</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<h2>Hello, I'm Dereon</h2>
+<p>Student | Future Air Force Member | Hard Worker</p>
+<button onclick="document.getElementById('about').scrollIntoView()">Learn More</button>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+<p>
+I'm a high school student interested in leadership, service, and building a successful future.
+My goal is to join the Air Force and pursue opportunities in military intelligence while continuing to develop strong discipline and teamwork skills.
+</p>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>Biology Genetics Project</h3>
+<p>Research project explaining inheritance and genetics concepts.</p>
+</div>
+
+<div class="card">
+<h3>Career Research Project</h3>
+<p>Exploring the role of a Military Intelligence Officer and the path to that career.</p>
+</div>
+
+<div class="card">
+<h3>Personal Designs</h3>
+<p>Streetwear and hoodie design concepts inspired by Y2K fashion.</p>
+</div>
+
+</div>
+</section>
+
+<section id="goals">
+<h2>Future Goals</h2>
+<ul>
+<li>Graduate high school with strong grades</li>
+<li>Develop leadership and discipline</li>
+<li>Join the United States Air Force</li>
+<li>Pursue a career in Military Intelligence</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: your@email.com</p>
+<p>Instagram: @yourusername</p>
+</section>
+
+<footer>
+© 2026 Dereon Crawford
+</footer>
+
+</body>
+</html>
